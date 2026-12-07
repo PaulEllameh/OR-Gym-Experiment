@@ -1,0 +1,251 @@
+OR-Gym Inventory Management Simulation
+---------------------------------------
+Episode length: 30 days
+Initial inventory: [100. 100. 200.]
+Lead times: [ 3  5 10]
+Observation shape: (33,)
+Action space: Box([0 0 0], [100  90  80], (3,), int16)
+
+Day 1
+  Demand: 21
+  Orders: [20 20 20]
+  Inventory: [ 79.  80. 180.]
+  Retailer sales: 21
+  Retailer backlog: 0
+  Reward: 3.15
+
+Day 2
+  Demand: 21
+  Orders: [20 20 20]
+  Inventory: [ 58.  60. 160.]
+  Retailer sales: 21
+  Retailer backlog: 0
+  Reward: 9.02
+
+Day 3
+  Demand: 19
+  Orders: [20 20 20]
+  Inventory: [ 39.  40. 140.]
+  Retailer sales: 19
+  Retailer backlog: 0
+  Reward: 10.49
+
+Day 4
+  Demand: 19
+  Orders: [20 20 20]
+  Inventory: [ 40.  20. 120.]
+  Retailer sales: 19
+  Retailer backlog: 0
+  Reward: 12.78
+
+Day 5
+  Demand: 32
+  Orders: [20 20 20]
+  Inventory: [ 28.   0. 100.]
+  Retailer sales: 32
+  Retailer backlog: 0
+  Reward: 39.66
+
+Day 6
+  Demand: 24
+  Orders: [20 20 20]
+  Inventory: [24. 20. 80.]
+  Retailer sales: 24
+  Retailer backlog: 0
+  Reward: 23.10
+
+Day 7
+  Demand: 12
+  Orders: [20 20 20]
+  Inventory: [32. 20. 60.]
+  Retailer sales: 12
+  Retailer backlog: 0
+  Reward: 2.25
+
+Day 8
+  Demand: 19
+  Orders: [20 20 20]
+  Inventory: [33. 20. 40.]
+  Retailer sales: 19
+  Retailer backlog: 0
+  Reward: 14.18
+
+Day 9
+  Demand: 14
+  Orders: [20 20 20]
+  Inventory: [19. 20. 20.]
+  Retailer sales: 14
+  Retailer backlog: 0
+  Reward: 8.35
+
+Day 10
+  Demand: 20
+  Orders: [20 20 20]
+  Inventory: [19. 20.  0.]
+  Retailer sales: 20
+  Retailer backlog: 0
+  Reward: 17.98
+
+Day 11
+  Demand: 17
+  Orders: [20 20 20]
+  Inventory: [22. 20. 20.]
+  Retailer sales: 17
+  Retailer backlog: 0
+  Reward: 11.21
+
+Day 12
+  Demand: 19
+  Orders: [20 20 20]
+  Inventory: [23. 20. 20.]
+  Retailer sales: 19
+  Retailer backlog: 0
+  Reward: 13.63
+
+Day 13
+  Demand: 21
+  Orders: [20 20 20]
+  Inventory: [22. 20. 20.]
+  Retailer sales: 21
+  Retailer backlog: 0
+  Reward: 16.10
+
+Day 14
+  Demand: 29
+  Orders: [20 20 20]
+  Inventory: [13. 20. 20.]
+  Retailer sales: 29
+  Retailer backlog: 0
+  Reward: 27.29
+
+Day 15
+  Demand: 18
+  Orders: [20 20 20]
+  Inventory: [15. 20. 20.]
+  Retailer sales: 18
+  Retailer backlog: 0
+  Reward: 11.91
+
+Day 16
+  Demand: 23
+  Orders: [20 20 20]
+  Inventory: [12.  0. 20.]
+  Retailer sales: 23
+  Retailer backlog: 0
+  Reward: 19.44
+
+Day 17
+  Demand: 22
+  Orders: [20 20 20]
+  Inventory: [10. 20. 20.]
+  Retailer sales: 22
+  Retailer backlog: 0
+  Reward: 15.66
+
+Day 18
+  Demand: 16
+  Orders: [20 20 20]
+  Inventory: [14. 20. 20.]
+  Retailer sales: 16
+  Retailer backlog: 0
+  Reward: 7.69
+
+Day 19
+  Demand: 17
+  Orders: [20 20 20]
+  Inventory: [17. 20. 20.]
+  Retailer sales: 17
+  Retailer backlog: 0
+  Reward: 8.35
+
+Day 20
+  Demand: 21
+  Orders: [20 20 20]
+  Inventory: [ 0. 20. 20.]
+  Retailer sales: 17
+  Retailer backlog: 4
+  Reward: 9.31
+
+Day 21
+  Demand: 16
+  Orders: [20 20 20]
+  Inventory: [ 0. 20. 20.]
+  Retailer sales: 20
+  Retailer backlog: 0
+  Reward: 12.51
+
+Day 22
+  Demand: 22
+  Orders: [20 20 20]
+  Inventory: [ 0. 20. 20.]
+  Retailer sales: 20
+  Retailer backlog: 2
+  Reward: 12.03
+
+Day 23
+  Demand: 19
+  Orders: [20 20 20]
+  Inventory: [ 0. 20. 20.]
+  Retailer sales: 20
+  Retailer backlog: 1
+  Reward: 11.72
+
+Day 24
+  Demand: 15
+  Orders: [20 20 20]
+  Inventory: [ 4. 20. 20.]
+  Retailer sales: 16
+  Retailer backlog: 0
+  Reward: 7.15
+
+Day 25
+  Demand: 22
+  Orders: [20 20 20]
+  Inventory: [ 2. 20. 20.]
+  Retailer sales: 22
+  Retailer backlog: 0
+  Reward: 12.85
+
+Day 26
+  Demand: 15
+  Orders: [20 20 20]
+  Inventory: [ 7. 20. 20.]
+  Retailer sales: 15
+  Retailer backlog: 0
+  Reward: 5.58
+
+Day 27
+  Demand: 25
+  Orders: [20 20 20]
+  Inventory: [ 2. 20. 20.]
+  Retailer sales: 25
+  Retailer backlog: 0
+  Reward: 14.81
+
+Day 28
+  Demand: 25
+  Orders: [20 20 20]
+  Inventory: [ 0. 20. 20.]
+  Retailer sales: 22
+  Retailer backlog: 3
+  Reward: 11.73
+
+Day 29
+  Demand: 23
+  Orders: [20 20 20]
+  Inventory: [ 0. 20. 20.]
+  Retailer sales: 20
+  Retailer backlog: 6
+  Reward: 9.55
+
+Day 30
+  Demand: 17
+  Orders: [20 20 20]
+  Inventory: [ 0. 20. 20.]
+  Retailer sales: 20
+  Retailer backlog: 3
+  Reward: 9.38
+
+---------------------------------------
+Simulation completed successfully!
+Total episode reward: 388.85
